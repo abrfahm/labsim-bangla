@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/displacementchart.tsx","./src/engine/colortracker.ts","./src/engine/kalman2d.ts","./src/engine/pendulumphysics.ts","./src/engine/syntheticlab.ts","./src/i18n/translations.ts"],"version":"5.9.3"}
